@@ -1,2 +1,2 @@
 # ttt
-old abandoned code, for backup purposes only
+shitty old abandoned code, for backup purposes only
